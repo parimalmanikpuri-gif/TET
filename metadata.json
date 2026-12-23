@@ -1,0 +1,6 @@
+{
+  "name": "Hostline",
+  "description": "Restaurant host-stand floor map and walk-in waitlist board for managing tables, seating timers, and party queues.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
